@@ -1,0 +1,6 @@
+-keep class androidx.core.app.CoreComponentFactory { <init>(); }
+-keep class androidx.profileinstaller.ProfileInstallReceiver { <init>(); }
+-keep class androidx.startup.InitializationProvider { <init>(); }
+-keep class com.example.smartremote.MainActivity { <init>(); }
+-keep class com.example.smartremote.RemoteApplication { <init>(); }
+-keep class com.example.smartremote.RemoteService { <init>(); }
