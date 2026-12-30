@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.AdSheild" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/shield_accent</item>
+        <item name="colorPrimaryVariant">@color/shield_title</item>
+        <item name="colorOnPrimary">@color/shield_on_accent</item>
+        <item name="colorSecondary">@color/shield_accent</item>
+        <item name="colorSecondaryVariant">@color/shield_title</item>
+        <item name="colorOnSecondary">@color/shield_on_accent</item>
+        <item name="colorSurface">@color/shield_card</item>
+        <item name="colorOnSurface">@color/shield_title</item>
+        <item name="android:colorBackground">@color/shield_surface</item>
+        <item name="android:statusBarColor">@color/shield_navigation</item>
+        <item name="android:navigationBarColor">@color/shield_navigation</item>
+        <item name="android:windowLightStatusBar">true</item>
+            </style>
+</resources>

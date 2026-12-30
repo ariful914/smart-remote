@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="shield_title">#FFE5F2EE</color>
+    <color name="shield_accent">#FF79DCC6</color>
+    <color name="shield_on_accent">#FF08211B</color>
+    <color name="shield_tab_text">#FFB6C8C2</color>
+    <color name="shield_surface">#FF121A1D</color>
+    <color name="shield_navigation">#FF0D1518</color>
+    <color name="shield_card">#FF1B272B</color>
+    <color name="shield_button_surface">#FF243A3D</color>
+    <color name="shield_hero_error">#FF422B2B</color>
+    <color name="shield_hero_on">#FF183A35</color>
+    <color name="shield_hero_off">#FF202E40</color>
+    <color name="shield_error_text">#FFFFB4A5</color>
+    <color name="shield_metric_requests">#FF1F3048</color>
+    <color name="shield_metric_requests_text">#FFB7D0FF</color>
+    <color name="shield_metric_blocked">#FF3D2928</color>
+    <color name="shield_metric_blocked_text">#FFFFB4A5</color>
+    <color name="shield_metric_allowed">#FF1B352E</color>
+    <color name="shield_metric_allowed_text">#FFA8E2C5</color>
+    <color name="shield_metric_rate">#FF302A40</color>
+    <color name="shield_metric_rate_text">#FFD5C4FF</color>
+    <color name="shield_menu_active">#FF215F53</color>
+    <color name="shield_menu_selected">#FF28443D</color>
+    <color name="shield_menu_selected_text">#FFE5F2EE</color>
+</resources>

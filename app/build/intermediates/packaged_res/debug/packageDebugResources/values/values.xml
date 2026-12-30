@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="shield_accent">#FF006958</color>
+    <color name="shield_button_surface">#FFFFFFFF</color>
+    <color name="shield_card">#FFFFFFFF</color>
+    <color name="shield_error_text">#FF943926</color>
+    <color name="shield_hero_error">#FFFFE6DF</color>
+    <color name="shield_hero_off">#FFE7EEFB</color>
+    <color name="shield_hero_on">#FFD4F5E9</color>
+    <color name="shield_menu_active">#FF00695C</color>
+    <color name="shield_menu_selected">#FFB9EBDD</color>
+    <color name="shield_menu_selected_text">#FF162E2B</color>
+    <color name="shield_metric_allowed">#FFE0F3EA</color>
+    <color name="shield_metric_allowed_text">#FF19644D</color>
+    <color name="shield_metric_blocked">#FFFCE7E2</color>
+    <color name="shield_metric_blocked_text">#FF944531</color>
+    <color name="shield_metric_rate">#FFEEE9FC</color>
+    <color name="shield_metric_rate_text">#FF61478F</color>
+    <color name="shield_metric_requests">#FFE4EDFF</color>
+    <color name="shield_metric_requests_text">#FF31558C</color>
+    <color name="shield_navigation">#FFEAF2EF</color>
+    <color name="shield_on_accent">#FFFFFFFF</color>
+    <color name="shield_surface">#FFF7FAF9</color>
+    <color name="shield_tab_text">#FF475956</color>
+    <color name="shield_title">#FF162E2B</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">AdSheild</string>
+    <string name="touchpad_service_description">Receives touchpad gestures from your paired phone to control the TV pointer.</string>
+    <style name="ShieldTheme" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#00695C</item>
+        <item name="colorSecondary">#00796B</item>
+        <item name="android:windowBackground">#F7FAF9</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7FAF9</item>
+        <item name="colorSecondaryContainer">#B9EBDD</item>
+        <item name="colorSurface">#F7FAF9</item>
+        <item name="android:navigationBarColor">#EAF2EF</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.AdSheild" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/shield_accent</item>
+        <item name="colorPrimaryVariant">@color/shield_title</item>
+        <item name="colorOnPrimary">@color/shield_on_accent</item>
+        <item name="colorSecondary">@color/shield_accent</item>
+        <item name="colorSecondaryVariant">@color/shield_title</item>
+        <item name="colorOnSecondary">@color/shield_on_accent</item>
+        <item name="colorSurface">@color/shield_card</item>
+        <item name="colorOnSurface">@color/shield_title</item>
+        <item name="android:colorBackground">@color/shield_surface</item>
+        <item name="android:statusBarColor">@color/shield_navigation</item>
+        <item name="android:navigationBarColor">@color/shield_navigation</item>
+        <item name="android:windowLightStatusBar">true</item>
+            </style>
+</resources>

@@ -1,18 +1,102 @@
 [
     {
-        "merged": "com.example.smartremote.app-debug-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "com.example.smartremote.app-main-49:/mipmap-anydpi-v26/ic_launcher.xml"
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\xml\\data_extraction_rules.xml"
     },
     {
-        "merged": "com.example.smartremote.app-debug-47:/drawable_ic_remote_background.xml.flat",
-        "source": "com.example.smartremote.app-main-49:/drawable/ic_remote_background.xml"
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_ic_chart.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\ic_chart.xml"
     },
     {
-        "merged": "com.example.smartremote.app-debug-47:/mipmap-anydpi-v33_ic_launcher.xml.flat",
-        "source": "com.example.smartremote.app-main-49:/mipmap-anydpi-v33/ic_launcher.xml"
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_shield.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\shield.xml"
     },
     {
-        "merged": "com.example.smartremote.app-debug-47:/drawable_ic_remote.xml.flat",
-        "source": "com.example.smartremote.app-main-49:/drawable/ic_remote.xml"
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_tv_menu_item.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\tv_menu_item.xml"
+    },
+    {
+        "merged": "com.example.smartremote.app-debug-69:/xml_touchpad_accessibility_service.xml.flat",
+        "source": "com.example.smartremote.app-main-71:/xml/touchpad_accessibility_service.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\xml_touchpad_accessibility_service.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\xml\\touchpad_accessibility_service.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\color_nav_tint.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\color\\nav_tint.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_ic_remote.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\ic_remote.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_tv_banner.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\tv_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_ic_logo.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\ic_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_ic_remote_background.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\ic_remote_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_ic_filters.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\ic_filters.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_ic_block.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\ic_block.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\color_tv_menu_text.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\color\\tv_menu_text.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\mipmap-anydpi-v33_ic_launcher.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\mipmap-anydpi-v33\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_tv_focus.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\tv_focus.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\layout-television_activity_main.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\layout-television\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\layout_tv_menu_item.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\layout\\tv_menu_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-debug-69:\\drawable_ic_activity.xml.flat",
+        "source": "C:\\Users\\arifj\\.gradle\\daemon\\8.13\\com.example.smartremote.app-main-71:\\drawable\\ic_activity.xml"
     }
 ]

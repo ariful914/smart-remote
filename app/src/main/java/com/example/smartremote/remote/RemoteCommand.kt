@@ -3,7 +3,11 @@ package com.example.smartremote.remote
 enum class RemoteCommand(val androidKey: Int) {
     UP(19), DOWN(20), LEFT(21), RIGHT(22), OK(23),
     BACK(4), HOME(3), VOLUME_UP(24), VOLUME_DOWN(25),
-    MUTE(164), PLAY_PAUSE(85), PLAY(126), PAUSE(127), POWER_OFF(177);
+    MUTE(164), PLAY_PAUSE(85), PLAY(126), PAUSE(127), CHANNEL_UP(166), CHANNEL_DOWN(167),
+    PREVIOUS(88), NEXT(87), REWIND(89), FAST_FORWARD(90), STOP(86),
+    MENU(82), SETTINGS(176), INPUT(178), GUIDE(172), DELETE(67), ENTER(66),
+    ZERO(7), ONE(8), TWO(9), THREE(10), FOUR(11), FIVE(12), SIX(13), SEVEN(14), EIGHT(15), NINE(16),
+    POWER_OFF(177);
 
     companion object {
         private val spaces = Regex("\\s+")
@@ -40,6 +44,15 @@ enum class RemoteCommand(val androidKey: Int) {
                 "play", "resume" -> PLAY
                 "pause" -> PAUSE
                 "play pause", "toggle playback" -> PLAY_PAUSE
+                "next", "skip" -> NEXT
+                "previous" -> PREVIOUS
+                "rewind" -> REWIND
+                "fast forward" -> FAST_FORWARD
+                "stop" -> STOP
+                "settings" -> SETTINGS
+                "input", "source" -> INPUT
+                "channel up" -> CHANNEL_UP
+                "channel down" -> CHANNEL_DOWN
                 "power", "power off", "turn off", "turn off tv", "turn off the tv",
                 "turn the tv off", "switch off the tv", "sleep", "turn on tv", "turn on the tv", "wake tv" -> POWER_OFF
                 else -> null

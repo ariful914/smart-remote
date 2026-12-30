@@ -33,7 +33,8 @@ data class RemoteUiState(
     val retrying: Boolean = false,
     val status: String = "Find a TV on Wi-Fi",
     val prompt: Boolean = false,
-    val ready: Boolean = false
+    val ready: Boolean = false,
+    val error: String? = null
 )
 
 class RemoteViewModel(private val app: Application) : AndroidViewModel(app) {
@@ -67,6 +68,42 @@ class RemoteViewModel(private val app: Application) : AndroidViewModel(app) {
     private val wifiNetworks = linkedSetOf<Network>()
     private var monitor: ConnectivityManager.NetworkCallback? = null
     private val service = Intent(app, RemoteService::class.java)
+
+    private val history = app.getSharedPreferences("savedTVs", Application.MODE_PRIVATE)
+    private val _saved = MutableStateFlow(
+        (listOfNotNull(lastDevice) + history.all.keys.filter { it.startsWith("name:") }.map {
+            val host = it.removePrefix("name:")
+            TvDevice(history.getString(it, null) ?: host, host, history.getInt("port:$host", 6466))
+        }).distinctBy { it.host }
+    )
+    val saved = _saved.asStateFlow()
+
+    init {
+        // Migrate the last TV from versions that predate the saved device list.
+        lastDevice?.let { if (!history.contains("name:${it.host}")) saveDevice(it) }
+    }
+
+    private fun saveDevice(device: TvDevice) {
+        history.edit().putString("name:${device.host}", device.name)
+            .putInt("port:${device.host}", device.port ?: 6466).apply()
+    }
+
+    fun forget(device: TvDevice) {
+        val host = device.host
+        if (state.value.selectedDevice?.host == host) disconnect()
+        if (lastDevice?.host == host) {
+            lastDevice = null
+            prefs.edit().clear().apply()
+        }
+        history.edit().remove("name:$host").remove("port:$host").apply()
+        app.getSharedPreferences("tvKeysV2", Application.MODE_PRIVATE).edit()
+            .remove(host).remove("v3:$host").apply()
+        _saved.value = _saved.value.filterNot { it.host == host }
+    }
+
+    fun clearError() {
+        _state.value = state.value.copy(error = null)
+    }
 
     fun onVisible() {
         visible = true
@@ -135,6 +172,8 @@ class RemoteViewModel(private val app: Application) : AndroidViewModel(app) {
         val host = device.host
         remembered = device.copy(network = null)
         lastDevice = remembered
+        saveDevice(device)
+        _saved.value = listOf(device.copy(network = null)) + _saved.value.filterNot { it.host == host }
         failures = 0
         prefs.edit().putString("host", host).putString("name", device.name)
             .putInt("port", device.port ?: 0).putBoolean("autoConnect", true).remove("type").apply()
@@ -215,7 +254,7 @@ class RemoteViewModel(private val app: Application) : AndroidViewModel(app) {
         _picker.value = PickerState()
     }
 
-    val savedDevice: TvDevice? get() = lastDevice
+
 
     fun scan() {
         stopScan()
@@ -306,6 +345,32 @@ class RemoteViewModel(private val app: Application) : AndroidViewModel(app) {
 
     fun send(command: RemoteCommand) {
         if (state.value.ready) keys?.trySend(command)
+    }
+
+    fun sendText(text: String, onSent: () -> Unit = {}) {
+        val remote = transport ?: return
+        if (!state.value.ready) return
+        viewModelScope.launch(Dispatchers.IO) {
+            runCatching { remote.sendText(text) }.onSuccess {
+                withContext(Dispatchers.Main.immediate) { if (transport === remote) onSent() }
+            }.onFailure { error ->
+                withContext(Dispatchers.Main.immediate) {
+                    if (transport === remote) _state.value = state.value.copy(error = error.message ?: "TV keyboard unavailable")
+                }
+            }
+        }
+    }
+
+    fun launchApp(appLink: String) {
+        val remote = transport ?: return
+        if (!state.value.ready) return
+        viewModelScope.launch(Dispatchers.IO) {
+            runCatching { remote.launchApp(appLink) }.onFailure { error ->
+                withContext(Dispatchers.Main.immediate) {
+                    if (transport === remote) _state.value = state.value.copy(error = error.message ?: "App launch unavailable")
+                }
+            }
+        }
     }
 
     override fun onCleared() {

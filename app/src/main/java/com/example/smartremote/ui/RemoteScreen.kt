@@ -34,6 +34,13 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.smartremote.remote.RemoteCommand
+import com.example.smartremote.touchpad.TouchpadClient
+import com.google.mlkit.vision.barcode.common.Barcode
+import com.google.mlkit.vision.codescanner.GmsBarcodeScannerOptions
+import com.google.mlkit.vision.codescanner.GmsBarcodeScanning
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 private val Panel = Color(0xFF121D27)
 private val Accent = Color(0xFF79F2DC)
@@ -47,6 +54,12 @@ fun RemoteScreen(viewModel: RemoteViewModel) {
     val context = LocalContext.current
     var voiceTarget by rememberSaveable { mutableStateOf<String?>(null) }
     var powerTarget by rememberSaveable { mutableStateOf<String?>(null) }
+    var showMedia by rememberSaveable { mutableStateOf(false) }
+    var protection by rememberSaveable { mutableStateOf(false) }
+    var showKeyboard by rememberSaveable { mutableStateOf(false) }
+    var showApps by rememberSaveable { mutableStateOf(false) }
+    var showTouchpadSetup by rememberSaveable { mutableStateOf(false) }
+    var touchClient by remember { mutableStateOf<TouchpadClient?>(null) }
     fun message(text: String) = Toast.makeText(context, text, Toast.LENGTH_SHORT).show()
 
     val speech = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
@@ -61,21 +74,7 @@ fun RemoteScreen(viewModel: RemoteViewModel) {
         val spoken = phrase.orEmpty()
         val youtubeQuery = RemoteCommand.youtubeSearchQuery(spoken)
         if (youtubeQuery != null) {
-            val search = Intent(Intent.ACTION_SEARCH).apply {
-                setPackage("com.google.android.youtube")
-                putExtra("query", youtubeQuery)
-            }
-            try {
-                context.startActivity(search)
-            } catch (_: ActivityNotFoundException) {
-                try {
-                    context.startActivity(Intent(Intent.ACTION_VIEW,
-                        Uri.parse("https://www.youtube.com/results?search_query=" +
-                            Uri.encode(youtubeQuery))))
-                } catch (_: ActivityNotFoundException) {
-                    message("No app can open YouTube search.")
-                }
-            }
+            viewModel.launchApp("https://www.youtube.com/results?search_query=" + Uri.encode(youtubeQuery))
             return@rememberLauncherForActivityResult
         }
         when (val command = RemoteCommand.fromSpeech(spoken)) {
@@ -104,7 +103,43 @@ fun RemoteScreen(viewModel: RemoteViewModel) {
         }
     }
 
-    RemotePanel(
+    LaunchedEffect(state.error) {
+        state.error?.let { message(it); viewModel.clearError() }
+    }
+    DisposableEffect(touchClient) {
+        val client = touchClient
+        onDispose { client?.close() }
+    }
+    LaunchedEffect(host, state.ready) {
+        if (!state.ready) {
+            showKeyboard = false
+            showApps = false
+            showTouchpadSetup = false
+            touchClient = null
+        }
+    }
+    if (protection) {
+        fun openProtection(calls: Boolean) {
+            protection = false
+            context.startActivity(Intent(context, com.example.smartremote.adshield.MainActivity::class.java)
+                .putExtra("calls", calls))
+        }
+        AlertDialog(onDismissRequest = { protection = false }, title = { Text("Phone protection") },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Text("These settings apply to this phone. Set up TV filtering on the TV.")
+                    Button({ openProtection(false) }, Modifier.fillMaxWidth()) { Text("Ad & tracker filtering") }
+                    OutlinedButton({ openProtection(true) }, Modifier.fillMaxWidth()) { Text("Spam call protection") }
+                }
+            }, confirmButton = { TextButton({ protection = false }) { Text("Close") } })
+    }
+
+    if (showMedia) {
+        MediaScreen(state.ready, viewModel::send) { showMedia = false }
+    } else if (touchClient != null) {
+        TouchpadScreen(touchClient!!, onClose = { touchClient?.close(); touchClient = null },
+            sendBack = { viewModel.send(RemoteCommand.BACK) }, sendHome = { viewModel.send(RemoteCommand.HOME) })
+    } else RemotePanel(
         state = state,
         find = {
             showDevices = true
@@ -113,8 +148,114 @@ fun RemoteScreen(viewModel: RemoteViewModel) {
         retry = viewModel::retryNow,
         power = { powerTarget = host },
         voice = ::listen,
+        keyboard = { showKeyboard = true },
+        apps = { showApps = true },
+        touchpad = { showTouchpadSetup = true },
+        media = { showMedia = true },
+        protection = { protection = true },
         send = viewModel::send
     )
+
+    if (showTouchpadSetup && !state.prompt && !showDevices) {
+        val hostInput = host.orEmpty()
+        var pinInput by remember(host) { mutableStateOf("") }
+        var error by remember { mutableStateOf<String?>(null) }
+        var connecting by remember { mutableStateOf(false) }
+        val pairingScope = rememberCoroutineScope()
+        AlertDialog(
+            onDismissRequest = { showTouchpadSetup = false },
+            title = { Text("Connect to TV touchpad") },
+            text = {
+                Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text("Open Smart Remote on the selected TV ($hostInput). Enable the TV receiver, then scan its QR or enter its PIN.")
+                    OutlinedButton(onClick = {
+                        val options = GmsBarcodeScannerOptions.Builder()
+                            .setBarcodeFormats(Barcode.FORMAT_QR_CODE)
+                            .enableAutoZoom()
+                            .build()
+                        GmsBarcodeScanning.getClient(context, options).startScan()
+                            .addOnSuccessListener { barcode ->
+                                val uri = barcode.rawValue?.let(Uri::parse)?.takeIf { it.isHierarchical }
+                                val host = uri?.getQueryParameter("host")
+                                val pin = uri?.getQueryParameter("pin")
+                                val port = uri?.getQueryParameter("port")?.toIntOrNull()
+                                if (uri?.scheme == "smartremote" && uri.host == "touchpad" &&
+                                    host == hostInput && port == com.example.smartremote.touchpad.TvTouchpadService.PORT &&
+                                    pin?.length == 6 && pin.all(Char::isDigit)) {
+                                    pinInput = pin
+                                    error = null
+                                } else error = "Scan the code on the selected TV."
+                            }
+                            .addOnFailureListener { error = it.message ?: "QR scan failed. Enter details manually." }
+                    }, Modifier.fillMaxWidth()) { Text("Scan TV QR code") }
+                    OutlinedTextField(pinInput, { pinInput = it.filter(Char::isDigit).take(6) }, label = { Text("6-digit TV PIN") }, singleLine = true)
+                    error?.let { Text(it, color = MaterialTheme.colorScheme.error) }
+                }
+            },
+            confirmButton = {
+                Button(enabled = !connecting && hostInput.isNotBlank() && pinInput.length == 6, onClick = {
+                    connecting = true
+                    val pin = pinInput
+                    pairingScope.launch {
+                        val client = TouchpadClient()
+                        try {
+                            withContext(Dispatchers.IO) { client.connect(hostInput, pin) }
+                            touchClient = client
+                            showTouchpadSetup = false
+                        } catch (e: Exception) {
+                            client.close()
+                            error = e.message ?: "Could not connect to TV"
+                        } finally {
+                            connecting = false
+                        }
+                    }
+                }) { Text(if (connecting) "Connecting…" else "Connect") }
+            },
+            dismissButton = { TextButton({ showTouchpadSetup = false }) { Text("Cancel") } }
+        )
+    }
+
+    if (showKeyboard && !state.prompt && !showDevices && !showTouchpadSetup) {
+        var text by remember(host) { mutableStateOf("") }
+        AlertDialog(
+            onDismissRequest = { showKeyboard = false },
+            title = { Text("Type on TV") },
+            text = {
+                Column {
+                    Row {
+                        TextButton({ viewModel.send(RemoteCommand.DELETE) }) { Text("TV backspace") }
+                        TextButton({ viewModel.send(RemoteCommand.ENTER) }) { Text("TV enter") }
+                    }
+                    OutlinedTextField(text, { text = it }, label = { Text("TV text field must be focused") },
+                    singleLine = true, keyboardOptions = KeyboardOptions(imeAction = ImeAction.Send),
+                    keyboardActions = KeyboardActions(onSend = {
+                        if (text.isNotEmpty()) viewModel.sendText(text) { showKeyboard = false }
+                    }))
+                }
+            },
+            confirmButton = { Button({ viewModel.sendText(text) { showKeyboard = false } }, enabled = text.isNotEmpty()) { Text("Send") } },
+            dismissButton = { TextButton({ showKeyboard = false }) { Text("Cancel") } }
+        )
+    }
+    if (showApps && !state.prompt && !showDevices && !showTouchpadSetup) {
+        AlertDialog(
+            onDismissRequest = { showApps = false },
+            title = { Text("TV apps") },
+            text = { Text("Open Smart Remote on TV to browse installed apps with the directional pad, or use a shortcut.") },
+            confirmButton = {
+                Column {
+                    Button({ viewModel.launchApp("smartremote://apps"); showApps = false }) {
+                        Text("Browse apps on TV")
+                    }
+                    listOf("YouTube" to "https://www.youtube.com/", "Netflix" to "https://www.netflix.com/",
+                        "Prime Video" to "https://app.primevideo.com/").forEach { (name, link) ->
+                        TextButton(onClick = { viewModel.launchApp(link); showApps = false }) { Text(name) }
+                    }
+                }
+            },
+            dismissButton = { TextButton({ showApps = false }) { Text("Cancel") } }
+        )
+    }
 
     if (state.prompt) {
         var code by rememberSaveable(host) { mutableStateOf("") }
@@ -138,7 +279,7 @@ fun RemoteScreen(viewModel: RemoteViewModel) {
         AlertDialog(
             onDismissRequest = { powerTarget = null },
             title = { Text("Turn off the TV?") },
-            text = { Text("This sends the TV power toggle. Press again to turn it back on.") },
+            text = { Text("This toggles TV power. Waking the TV may require its physical remote.") },
             confirmButton = {
                 Button(onClick = {
                     powerTarget = null
@@ -156,6 +297,14 @@ fun RemoteScreen(viewModel: RemoteViewModel) {
 @Composable
 private fun DevicePicker(state: RemoteUiState, viewModel: RemoteViewModel, onDismiss: () -> Unit) {
     val picker by viewModel.picker.collectAsState()
+    val savedDevices by viewModel.saved.collectAsState()
+    var forget by remember { mutableStateOf<com.example.smartremote.model.TvDevice?>(null) }
+    forget?.let { device ->
+        AlertDialog(onDismissRequest = { forget = null }, title = { Text("Forget ${device.name}?") },
+            text = { Text("This removes pairing from this phone. A new TV code will be required.") },
+            confirmButton = { TextButton({ viewModel.forget(device); forget = null }) { Text("Forget") } },
+            dismissButton = { TextButton({ forget = null }) { Text("Cancel") } })
+    }
     var ip by rememberSaveable { mutableStateOf("") }
     var manual by rememberSaveable { mutableStateOf(false) }
     var reset by rememberSaveable { mutableStateOf(false) }
@@ -192,21 +341,17 @@ private fun DevicePicker(state: RemoteUiState, viewModel: RemoteViewModel, onDis
                         }) { Text("Disconnect", color = Color(0xFFFF9397)) }
                     }
                 }
-                viewModel.savedDevice?.takeIf { it.host != state.selectedDevice?.host || reset }?.let { saved ->
-                    OutlinedButton(
-                        onClick = {
+                if (savedDevices.isNotEmpty()) Text("Saved TVs", fontWeight = FontWeight.SemiBold)
+                savedDevices.forEach { saved ->
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f).clickable {
                             dismiss()
                             viewModel.select(saved, reset)
-                        },
-                        modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp)
-                    ) {
-                        Icon(Icons.Default.History, null, tint = Accent)
-                        Spacer(Modifier.width(10.dp))
-                        Column(Modifier.weight(1f)) {
-                            Text("Last connected TV", color = Accent)
-                            Text(if (saved.name == saved.host) saved.host else "${saved.name} · ${saved.host}", color = Muted)
+                        }.padding(vertical = 10.dp)) {
+                            Text(saved.name, color = Accent)
+                            Text(saved.host, color = Muted)
                         }
-                        Icon(Icons.Default.ChevronRight, null, tint = Muted)
+                        TextButton({ forget = saved }) { Text("Forget") }
                     }
                 }
                 Row(verticalAlignment = Alignment.CenterVertically) {

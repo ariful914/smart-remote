@@ -1,0 +1,13 @@
+<resources>
+    <style name="ShieldTheme" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#00695C</item>
+        <item name="colorSecondary">#00796B</item>
+        <item name="android:windowBackground">#F7FAF9</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7FAF9</item>
+        <item name="colorSecondaryContainer">#B9EBDD</item>
+        <item name="colorSurface">#F7FAF9</item>
+        <item name="android:navigationBarColor">#EAF2EF</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

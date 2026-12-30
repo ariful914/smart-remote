@@ -1,0 +1,7 @@
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:minHeight="54dp" android:gravity="center_vertical"
+    android:paddingStart="16dp" android:paddingEnd="12dp"
+    android:fontFamily="sans-serif-medium" android:textSize="18sp"
+    android:textColor="@color/tv_menu_text" android:background="@drawable/tv_menu_item"
+    android:focusable="true"/>

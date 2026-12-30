@@ -1,0 +1,4 @@
+<resources>
+    <string name="touchpad_service_description">Receives touchpad gestures from your paired phone to control the TV pointer.</string>
+    <string name="app_name">AdSheild</string>
+</resources>

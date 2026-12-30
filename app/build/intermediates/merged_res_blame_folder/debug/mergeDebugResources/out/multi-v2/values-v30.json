@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.smartremote.app-mergeDebugResources-45:/values-v30/values-v30.xml",
+            "outputFile": "com.example.smartremote.app-mergeDebugResources-67:/values-v30/values-v30.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\arifj\\.gradle\\caches\\9.6.0\\transforms\\5e90a292fae3469685c7299f25281769\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "source": "C:\\Users\\arifj\\.gradle\\caches\\8.13\\transforms\\e90d5c5721f61cb42bacad4b45bb9ed6\\transformed\\material3\\res\\values-v30\\values-v30.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

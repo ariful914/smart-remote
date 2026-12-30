@@ -46,6 +46,11 @@ internal fun RemotePanel(
     retry: () -> Unit,
     power: () -> Unit,
     voice: () -> Unit,
+    media: () -> Unit,
+    protection: () -> Unit,
+    keyboard: () -> Unit,
+    apps: () -> Unit,
+    touchpad: () -> Unit,
     send: (RemoteCommand) -> Unit
 ) {
     val view = LocalView.current
@@ -84,31 +89,34 @@ internal fun RemotePanel(
                     horizontalArrangement = Arrangement.spacedBy(28.dp)) {
                     DirectionPad(dial, key)
                     Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(gap)) {
-                        Header { press(power) }
+                        Header(protection) { press(power) }
                         DeviceCard(state, find, retry, compact)
-                        Column { Shortcuts(compact, { press(voice) }, key) }
+                        Column { Shortcuts(compact, { press(voice) }, { press(keyboard) }, { press(apps) }, { press(touchpad) }, media, key) }
                     }
                 }
             } else {
-                Header { press(power) }
+                Header(protection) { press(power) }
                 Spacer(Modifier.height(gap))
                 DeviceCard(state, find, retry, compact)
                 Spacer(Modifier.height(gap))
                 DirectionPad(dial, key)
                 Spacer(Modifier.height(gap))
-                Shortcuts(compact, { press(voice) }, key)
+                Shortcuts(compact, { press(voice) }, { press(keyboard) }, { press(apps) }, { press(touchpad) }, media, key)
             }
         }
     }
 }
 
 @Composable
-private fun Header(power: () -> Unit) {
+private fun Header(protection: () -> Unit, power: () -> Unit) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         Icon(Icons.Rounded.Sensors, null, tint = Ice, modifier = Modifier.size(32.dp))
         Spacer(Modifier.width(10.dp))
         Text("Smart Remote", Modifier.weight(1f), color = Frost, fontSize = 23.sp,
             letterSpacing = (-.8).sp, fontWeight = FontWeight.Bold)
+        IconButton(protection) {
+            Icon(Icons.Rounded.Shield, "Ad, tracker and spam protection", tint = Ice)
+        }
         Box(Modifier.size(50.dp).clip(CircleShape).background(Color(0xFF39262E))
             .border(1.dp, Color(0xFF663840), CircleShape).clickable(role = Role.Button, onClick = power),
             contentAlignment = Alignment.Center) {
@@ -266,11 +274,11 @@ private fun Modifier.press(action: () -> Unit): Modifier {
 }
 
 @Composable
-private fun Shortcuts(compact: Boolean, voice: () -> Unit, send: (RemoteCommand) -> Unit) {
+private fun Shortcuts(compact: Boolean, voice: () -> Unit, keyboard: () -> Unit, apps: () -> Unit, touchpad: () -> Unit, media: () -> Unit, send: (RemoteCommand) -> Unit) {
     val shape = RoundedCornerShape(21.dp)
     val surface = Brush.verticalGradient(listOf(Color(0xFF23303D), Color(0xFF19222D)))
     val size = if (compact) 54.dp else 60.dp
-    val spacing = Arrangement.spacedBy(10.dp)
+    val spacing = Arrangement.spacedBy(8.dp)
     fun Modifier.tile() = clip(shape).background(surface).border(1.dp, Hairline, shape)
     Row(Modifier.fillMaxWidth(), horizontalArrangement = spacing) {
         @Composable
@@ -286,7 +294,24 @@ private fun Shortcuts(compact: Boolean, voice: () -> Unit, send: (RemoteCommand)
         shortcut(Icons.Rounded.Home, "Home") { send(RemoteCommand.HOME) }
         shortcut(Icons.Rounded.Mic, "Voice", Ice, voice)
     }
-    Spacer(Modifier.height(12.dp))
+    Spacer(Modifier.height(8.dp))
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = spacing) {
+        @Composable
+        fun action(icon: ImageVector, label: String, callback: () -> Unit) {
+            Column(Modifier.weight(1f).tile().press(callback)
+                .padding(vertical = if (compact) 9.dp else 12.dp),
+                horizontalAlignment = Alignment.CenterHorizontally) {
+                Icon(icon, null, Modifier.size(24.dp), tint = Ice)
+                Spacer(Modifier.height(3.dp))
+                Text(label, fontSize = 13.sp, color = Frost, fontWeight = FontWeight.Medium)
+            }
+        }
+        action(Icons.Rounded.Keyboard, "Keyboard", keyboard)
+        action(Icons.Rounded.Apps, "Apps", apps)
+        action(Icons.Rounded.Mouse, "Air mouse", touchpad)
+        action(Icons.Rounded.Cast, "Media", media)
+    }
+    Spacer(Modifier.height(8.dp))
     Row(Modifier.fillMaxWidth(), horizontalArrangement = spacing) {
         @Composable
         fun button(icon: ImageVector, label: String, command: RemoteCommand, modifier: Modifier) {
@@ -307,6 +332,20 @@ private fun Shortcuts(compact: Boolean, voice: () -> Unit, send: (RemoteCommand)
             Icon(Icons.Rounded.Pause, null, Modifier.size(18.dp), tint = Frost)
         }
     }
+    Spacer(Modifier.height(8.dp))
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = spacing) {
+        @Composable
+        fun channel(label: String, icon: ImageVector, command: RemoteCommand) {
+            Row(Modifier.weight(1f).height(42.dp).tile().press { send(command) },
+                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
+                Icon(icon, label, tint = Frost)
+                Spacer(Modifier.width(4.dp))
+                Text(label, color = Frost, fontSize = 13.sp, fontWeight = FontWeight.Medium)
+            }
+        }
+        channel("Channel up", Icons.Rounded.KeyboardArrowUp, RemoteCommand.CHANNEL_UP)
+        channel("Channel down", Icons.Rounded.KeyboardArrowDown, RemoteCommand.CHANNEL_DOWN)
+    }
 }
 
 @Preview(name = "Phone", widthDp = 390, heightDp = 800)
@@ -316,6 +355,6 @@ private fun Shortcuts(compact: Boolean, voice: () -> Unit, send: (RemoteCommand)
 @Composable
 private fun RemotePreview() {
     SmartRemoteTheme {
-        RemotePanel(RemoteUiState(), {}, {}, {}, {}, {})
+        RemotePanel(RemoteUiState(), {}, {}, {}, {}, {}, {}, {}, {}, {}, {})
     }
 }

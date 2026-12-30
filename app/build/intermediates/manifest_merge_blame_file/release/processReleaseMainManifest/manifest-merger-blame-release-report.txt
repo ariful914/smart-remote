@@ -1,8 +1,8 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
 3    package="com.example.smartremote"
-4    android:versionCode="1"
-5    android:versionName="1.0" >
+4    android:versionCode="6"
+5    android:versionName="1.6" >
 6
 7    <uses-sdk
 8        android:minSdkVersion="26"
@@ -11,146 +11,576 @@
 11    <uses-permission android:name="android.permission.INTERNET" />
 11-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:2:5-67
 11-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:2:22-64
-12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-12-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:3:5-79
-12-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:3:22-76
-13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
-13-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:4:5-76
-13-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:4:22-73
-14    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
-14-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:5:5-86
-14-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:5:22-83
-15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
-15-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:7:5-77
-15-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:7:22-74
-16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
-16-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:8:5-94
-16-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:8:22-91
-17
-18    <permission
-18-->[androidx.core:core:1.13.1] C:\Users\arifj\.gradle\caches\9.6.0\transforms\ddeb5af2dda6e15dcf8308a9aac3e5e5\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
-19        android:name="com.example.smartremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-19-->[androidx.core:core:1.13.1] C:\Users\arifj\.gradle\caches\9.6.0\transforms\ddeb5af2dda6e15dcf8308a9aac3e5e5\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
-20        android:protectionLevel="signature" />
-20-->[androidx.core:core:1.13.1] C:\Users\arifj\.gradle\caches\9.6.0\transforms\ddeb5af2dda6e15dcf8308a9aac3e5e5\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
-21
-22    <uses-permission android:name="com.example.smartremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-22-->[androidx.core:core:1.13.1] C:\Users\arifj\.gradle\caches\9.6.0\transforms\ddeb5af2dda6e15dcf8308a9aac3e5e5\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
-22-->[androidx.core:core:1.13.1] C:\Users\arifj\.gradle\caches\9.6.0\transforms\ddeb5af2dda6e15dcf8308a9aac3e5e5\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
-23
-24    <application
-24-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:10:5-31:19
-25        android:name="com.example.smartremote.RemoteApplication"
-25-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:11:9-42
-26        android:allowBackup="false"
-26-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:12:9-36
-27        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-27-->[androidx.core:core:1.13.1] C:\Users\arifj\.gradle\caches\9.6.0\transforms\ddeb5af2dda6e15dcf8308a9aac3e5e5\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
-28        android:extractNativeLibs="false"
-29        android:icon="@mipmap/ic_launcher"
-29-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:13:9-43
-30        android:label="Smart Remote"
-30-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:15:9-37
-31        android:roundIcon="@mipmap/ic_launcher"
-31-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:14:9-48
-32        android:supportsRtl="true"
-32-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:16:9-35
-33        android:theme="@android:style/Theme.Material.Light.NoActionBar"
-33-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:17:9-72
-34        android:usesCleartextTraffic="false" >
-34-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:18:9-45
-35        <service
-35-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:19:9-22:63
-36            android:name="com.example.smartremote.RemoteService"
-36-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:20:13-42
-37            android:exported="false"
-37-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:21:13-37
-38            android:foregroundServiceType="connectedDevice" />
-38-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:22:13-60
-39
-40        <activity
-40-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:23:9-30:20
-41            android:name="com.example.smartremote.MainActivity"
-41-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:24:13-41
-42            android:exported="true" >
-42-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:25:13-36
-43            <intent-filter>
-43-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:26:13-29:29
-44                <action android:name="android.intent.action.MAIN" />
-44-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:27:17-69
-44-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:27:25-66
-45
-46                <category android:name="android.intent.category.LAUNCHER" />
-46-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:28:17-77
-46-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:28:27-74
-47            </intent-filter>
-48        </activity>
+12    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+12-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:3:5-83
+12-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:3:22-80
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:4:5-79
+13-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:4:22-76
+14    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+14-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:5:5-76
+14-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:5:22-73
+15    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+15-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:6:5-86
+15-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:6:22-83
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+16-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:8:5-77
+16-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:8:22-74
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+17-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:9:5-94
+17-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:9:22-91
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+18-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:12:5-91
+18-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:12:22-89
+19
+20    <uses-feature
+20-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:13:5-86
+21        android:name="android.software.leanback"
+21-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:13:19-59
+22        android:required="false" />
+22-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:13:60-84
+23    <uses-feature
+23-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:14:5-89
+24        android:name="android.hardware.touchscreen"
+24-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:14:19-62
+25        android:required="false" />
+25-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:14:63-87
+26
+27    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED" />
+27-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:15:5-92
+27-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:15:22-90
+28    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+28-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:16:5-76
+28-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:16:22-74
+29    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+29-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:17:5-77
+29-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:17:22-75
+30    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+30-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:18:5-81
+30-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:18:22-79
+31
+32    <queries>
+32-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:19:5-28:15
+33        <intent>
+33-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:20:9-23:18
+34            <action android:name="android.intent.action.MAIN" />
+34-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:21:13-64
+34-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:21:21-62
+35
+36            <category android:name="android.intent.category.LAUNCHER" />
+36-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:22:13-72
+36-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:22:23-70
+37        </intent>
+38        <intent>
+38-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:24:9-27:18
+39            <action android:name="android.intent.action.MAIN" />
+39-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:21:13-64
+39-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:21:21-62
+40
+41            <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+41-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:26:13-81
+41-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:26:23-79
+42        </intent>
+43
+44        <package android:name="com.google.android.gms.policy_cast_dynamite" />
+44-->[com.google.android.gms:play-services-cast-framework:22.3.1] C:\Users\arifj\.gradle\caches\8.13\transforms\109849e1c87498981fbcc6a015459df7\transformed\play-services-cast-framework-22.3.1\AndroidManifest.xml:15:9-79
+44-->[com.google.android.gms:play-services-cast-framework:22.3.1] C:\Users\arifj\.gradle\caches\8.13\transforms\109849e1c87498981fbcc6a015459df7\transformed\play-services-cast-framework-22.3.1\AndroidManifest.xml:15:18-76
+45    </queries>
+46
+47    <uses-permission android:name="android.permission.WAKE_LOCK" />
+47-->[androidx.media3:media3-exoplayer:1.11.2] C:\Users\arifj\.gradle\caches\8.13\transforms\d7fbe614a0537906ed57eb6364e85d0f\transformed\media3-exoplayer-1.11.2\AndroidManifest.xml:23:5-68
+47-->[androidx.media3:media3-exoplayer:1.11.2] C:\Users\arifj\.gradle\caches\8.13\transforms\d7fbe614a0537906ed57eb6364e85d0f\transformed\media3-exoplayer-1.11.2\AndroidManifest.xml:23:22-65
+48    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+48-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:25:5-81
+48-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:25:22-78
 49
-50        <provider
-50-->[androidx.emoji2:emoji2:1.3.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\28c234bad61da45354fbf7a2b45f4b2f\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
-51            android:name="androidx.startup.InitializationProvider"
-51-->[androidx.emoji2:emoji2:1.3.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\28c234bad61da45354fbf7a2b45f4b2f\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
-52            android:authorities="com.example.smartremote.androidx-startup"
-52-->[androidx.emoji2:emoji2:1.3.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\28c234bad61da45354fbf7a2b45f4b2f\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
-53            android:exported="false" >
-53-->[androidx.emoji2:emoji2:1.3.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\28c234bad61da45354fbf7a2b45f4b2f\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
-54            <meta-data
-54-->[androidx.emoji2:emoji2:1.3.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\28c234bad61da45354fbf7a2b45f4b2f\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
-55                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-55-->[androidx.emoji2:emoji2:1.3.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\28c234bad61da45354fbf7a2b45f4b2f\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
-56                android:value="androidx.startup" />
-56-->[androidx.emoji2:emoji2:1.3.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\28c234bad61da45354fbf7a2b45f4b2f\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
-57            <meta-data
-57-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\arifj\.gradle\caches\9.6.0\transforms\4fcef9b19b9af1d9ab67059247c1e1b9\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
-58                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-58-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\arifj\.gradle\caches\9.6.0\transforms\4fcef9b19b9af1d9ab67059247c1e1b9\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
-59                android:value="androidx.startup" />
-59-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\arifj\.gradle\caches\9.6.0\transforms\4fcef9b19b9af1d9ab67059247c1e1b9\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
-60            <meta-data
-60-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
-61                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-61-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
-62                android:value="androidx.startup" />
-62-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
-63        </provider>
-64
-65        <receiver
-65-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
-66            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-66-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
-67            android:directBootAware="false"
-67-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
-68            android:enabled="true"
-68-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
-69            android:exported="true"
-69-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
-70            android:permission="android.permission.DUMP" >
-70-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
-71            <intent-filter>
-71-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
-72                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-72-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
-72-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
-73            </intent-filter>
-74            <intent-filter>
-74-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
-75                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-75-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
-75-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
-76            </intent-filter>
-77            <intent-filter>
-77-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
-78                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-78-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
-78-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
-79            </intent-filter>
-80            <intent-filter>
-80-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
-81                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-81-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
-81-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\9.6.0\transforms\e346d472a1aa832bf72ebd04690f24db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
-82            </intent-filter>
-83        </receiver>
-84    </application>
-85
-86</manifest>
+50    <permission
+50-->[androidx.core:core:1.16.0] C:\Users\arifj\.gradle\caches\8.13\transforms\8047f3fefe05532d325923bcf5b9f6f3\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+51        android:name="com.example.smartremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+51-->[androidx.core:core:1.16.0] C:\Users\arifj\.gradle\caches\8.13\transforms\8047f3fefe05532d325923bcf5b9f6f3\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+52        android:protectionLevel="signature" />
+52-->[androidx.core:core:1.16.0] C:\Users\arifj\.gradle\caches\8.13\transforms\8047f3fefe05532d325923bcf5b9f6f3\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+53
+54    <uses-permission android:name="com.example.smartremote.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+54-->[androidx.core:core:1.16.0] C:\Users\arifj\.gradle\caches\8.13\transforms\8047f3fefe05532d325923bcf5b9f6f3\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+54-->[androidx.core:core:1.16.0] C:\Users\arifj\.gradle\caches\8.13\transforms\8047f3fefe05532d325923bcf5b9f6f3\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+55
+56    <application
+56-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:32:5-98:19
+57        android:name="com.example.smartremote.RemoteApplication"
+57-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:33:9-42
+58        android:allowBackup="false"
+58-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:34:9-36
+59        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+59-->[androidx.core:core:1.16.0] C:\Users\arifj\.gradle\caches\8.13\transforms\8047f3fefe05532d325923bcf5b9f6f3\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
+60        android:banner="@drawable/tv_banner"
+60-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:38:9-45
+61        android:extractNativeLibs="false"
+62        android:icon="@mipmap/ic_launcher"
+62-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:35:9-43
+63        android:label="Smart Remote"
+63-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:37:9-37
+64        android:roundIcon="@mipmap/ic_launcher"
+64-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:36:9-48
+65        android:supportsRtl="true"
+65-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:39:9-35
+66        android:theme="@style/Theme.AppCompat.DayNight.NoActionBar"
+66-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:40:9-68
+67        android:usesCleartextTraffic="false" >
+67-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:41:9-45
+68        <meta-data
+68-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:42:9-43:79
+69            android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME"
+69-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:42:20-100
+70            android:value="androidx.media3.cast.DefaultCastOptionsProvider" />
+70-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:43:13-76
+71
+72        <service
+72-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:44:9-45:61
+73            android:name="com.example.smartremote.PlaybackService"
+73-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:44:18-49
+74            android:exported="false"
+74-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:44:50-74
+75            android:foregroundServiceType="mediaPlayback" />
+75-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:45:13-58
+76
+77        <meta-data
+77-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:46:9-101
+78            android:name="com.google.mlkit.vision.DEPENDENCIES"
+78-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:46:20-71
+79            android:value="barcode_ui" />
+79-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:46:72-98
+80
+81        <service
+81-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:47:9-50:63
+82            android:name="com.example.smartremote.RemoteService"
+82-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:48:13-42
+83            android:exported="false"
+83-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:49:13-37
+84            android:foregroundServiceType="connectedDevice" />
+84-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:50:13-60
+85        <service
+85-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:51:9-62:19
+86            android:name="com.example.smartremote.touchpad.TvTouchpadService"
+86-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:52:13-55
+87            android:exported="true"
+87-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:55:13-36
+88            android:label="Smart Remote Touchpad"
+88-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:53:13-50
+89            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+89-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:54:13-79
+90            <intent-filter>
+90-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:56:13-58:29
+91                <action android:name="android.accessibilityservice.AccessibilityService" />
+91-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:57:17-92
+91-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:57:25-89
+92            </intent-filter>
+93
+94            <meta-data
+94-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:59:13-61:74
+95                android:name="android.accessibilityservice"
+95-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:60:17-60
+96                android:resource="@xml/touchpad_accessibility_service" />
+96-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:61:17-71
+97        </service>
+98
+99        <activity
+99-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:63:9-66:53
+100            android:name="com.example.smartremote.adshield.MainActivity"
+100-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:64:13-50
+101            android:exported="false"
+101-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:65:13-37
+102            android:theme="@style/Theme.AdSheild" />
+102-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:66:13-50
+103        <activity
+103-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:67:9-81:20
+104            android:name="com.example.smartremote.MainActivity"
+104-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:68:13-41
+105            android:exported="true" >
+105-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:69:13-36
+106            <intent-filter>
+106-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:70:13-74:29
+107                <action android:name="android.intent.action.MAIN" />
+107-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:21:13-64
+107-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:21:21-62
+108
+109                <category android:name="android.intent.category.LAUNCHER" />
+109-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:22:13-72
+109-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:22:23-70
+110                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+110-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:26:13-81
+110-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:26:23-79
+111            </intent-filter>
+112            <intent-filter>
+112-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:75:13-80:29
+113                <action android:name="android.intent.action.VIEW" />
+113-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:76:17-69
+113-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:76:25-66
+114
+115                <category android:name="android.intent.category.DEFAULT" />
+115-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:77:17-76
+115-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:77:27-73
+116                <category android:name="android.intent.category.BROWSABLE" />
+116-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:78:17-78
+116-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:78:27-75
+117
+118                <data
+118-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:79:17-74
+119                    android:host="apps"
+119-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:79:52-71
+120                    android:scheme="smartremote" />
+120-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:79:23-51
+121            </intent-filter>
+122        </activity>
+123
+124        <service
+124-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:85:9-91:19
+125            android:name="com.example.smartremote.adshield.SpamCallScreeningService"
+125-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:85:18-67
+126            android:exported="true"
+126-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:87:13-36
+127            android:permission="android.permission.BIND_SCREENING_SERVICE" >
+127-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:86:13-75
+128            <intent-filter>
+128-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:88:13-90:29
+129                <action android:name="android.telecom.CallScreeningService" />
+129-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:89:17-79
+129-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:89:25-76
+130            </intent-filter>
+131        </service>
+132        <service
+132-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:92:9-97:19
+133            android:name="com.example.smartremote.adshield.AdBlockVpnService"
+133-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:92:18-60
+134            android:exported="true"
+134-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:93:13-36
+135            android:foregroundServiceType="systemExempted"
+135-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:94:13-59
+136            android:permission="android.permission.BIND_VPN_SERVICE"
+136-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:92:61-117
+137            android:stopWithTask="false" >
+137-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:93:37-65
+138            <intent-filter>
+138-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:95:13-91
+139                <action android:name="android.net.VpnService" />
+139-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:95:28-75
+139-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:95:36-73
+140            </intent-filter>
+141
+142            <meta-data
+142-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:96:13-103
+143                android:name="android.net.VpnService.SUPPORTS_ALWAYS_ON"
+143-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:96:24-80
+144                android:value="true" />
+144-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:96:81-101
+145        </service>
+146        <!-- TODO: b/510644544 - Remove this workaround once minSdk is 38 -->
+147        <activity
+147-->[androidx.media3:media3-session:1.11.2] C:\Users\arifj\.gradle\caches\8.13\transforms\776b1556194fc384e76098022e0a3816\transformed\media3-session-1.11.2\AndroidManifest.xml:25:9-43:20
+148            android:name="androidx.media3.session.BluetoothValidationActivity"
+148-->[androidx.media3:media3-session:1.11.2] C:\Users\arifj\.gradle\caches\8.13\transforms\776b1556194fc384e76098022e0a3816\transformed\media3-session-1.11.2\AndroidManifest.xml:26:13-79
+149            android:excludeFromRecents="true"
+149-->[androidx.media3:media3-session:1.11.2] C:\Users\arifj\.gradle\caches\8.13\transforms\776b1556194fc384e76098022e0a3816\transformed\media3-session-1.11.2\AndroidManifest.xml:27:13-46
+150            android:exported="true"
+150-->[androidx.media3:media3-session:1.11.2] C:\Users\arifj\.gradle\caches\8.13\transforms\776b1556194fc384e76098022e0a3816\transformed\media3-session-1.11.2\AndroidManifest.xml:28:13-36
+151            android:noHistory="true"
+151-->[androidx.media3:media3-session:1.11.2] C:\Users\arifj\.gradle\caches\8.13\transforms\776b1556194fc384e76098022e0a3816\transformed\media3-session-1.11.2\AndroidManifest.xml:29:13-37
+152            android:permission="android.permission.BLUETOOTH_PRIVILEGED"
+152-->[androidx.media3:media3-session:1.11.2] C:\Users\arifj\.gradle\caches\8.13\transforms\776b1556194fc384e76098022e0a3816\transformed\media3-session-1.11.2\AndroidManifest.xml:30:13-73
+153            android:theme="@android:style/Theme.NoDisplay" >
+153-->[androidx.media3:media3-session:1.11.2] C:\Users\arifj\.gradle\caches\8.13\transforms\776b1556194fc384e76098022e0a3816\transformed\media3-session-1.11.2\AndroidManifest.xml:31:13-59
+154            <intent-filter>
+154-->[androidx.media3:media3-session:1.11.2] C:\Users\arifj\.gradle\caches\8.13\transforms\776b1556194fc384e76098022e0a3816\transformed\media3-session-1.11.2\AndroidManifest.xml:32:13-42:29
+155
+156                <!-- Omit CATEGORY_DEFAULT to avoid listing this app as a generic audio app. -->
+157                <action android:name="android.intent.action.VIEW" />
+157-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:76:17-69
+157-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:76:25-66
+158
+159                <data android:scheme="content" />
+159-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:79:17-74
+159-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:79:23-51
+160                <data android:host="media" />
+160-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:79:17-74
+160-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:79:52-71
+161                <!-- Satisfies the probe used in Bluetooths's MediaPlayerList.java on API 36 and 37. -->
+162                <data android:pathPrefix="/internal/audio/media/" />
+162-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:79:17-74
+163                <data android:mimeType="audio/*" />
+163-->F:\personal_workspace\SmartRemote-AndroidStudio\SmartRemote\app\src\main\AndroidManifest.xml:79:17-74
+164            </intent-filter>
+165        </activity>
+166
+167        <receiver
+167-->[com.google.android.gms:play-services-cast-framework:22.3.1] C:\Users\arifj\.gradle\caches\8.13\transforms\109849e1c87498981fbcc6a015459df7\transformed\play-services-cast-framework-22.3.1\AndroidManifest.xml:19:9-21:40
+168            android:name="com.google.android.gms.cast.framework.media.MediaIntentReceiver"
+168-->[com.google.android.gms:play-services-cast-framework:22.3.1] C:\Users\arifj\.gradle\caches\8.13\transforms\109849e1c87498981fbcc6a015459df7\transformed\play-services-cast-framework-22.3.1\AndroidManifest.xml:20:13-91
+169            android:exported="false" />
+169-->[com.google.android.gms:play-services-cast-framework:22.3.1] C:\Users\arifj\.gradle\caches\8.13\transforms\109849e1c87498981fbcc6a015459df7\transformed\play-services-cast-framework-22.3.1\AndroidManifest.xml:21:13-37
+170
+171        <service
+171-->[com.google.android.gms:play-services-cast-framework:22.3.1] C:\Users\arifj\.gradle\caches\8.13\transforms\109849e1c87498981fbcc6a015459df7\transformed\play-services-cast-framework-22.3.1\AndroidManifest.xml:23:9-25:40
+172            android:name="com.google.android.gms.cast.framework.ReconnectionService"
+172-->[com.google.android.gms:play-services-cast-framework:22.3.1] C:\Users\arifj\.gradle\caches\8.13\transforms\109849e1c87498981fbcc6a015459df7\transformed\play-services-cast-framework-22.3.1\AndroidManifest.xml:24:13-85
+173            android:exported="false" />
+173-->[com.google.android.gms:play-services-cast-framework:22.3.1] C:\Users\arifj\.gradle\caches\8.13\transforms\109849e1c87498981fbcc6a015459df7\transformed\play-services-cast-framework-22.3.1\AndroidManifest.xml:25:13-37
+174
+175        <provider
+175-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:29:9-37:20
+176            android:name="androidx.startup.InitializationProvider"
+176-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:30:13-67
+177            android:authorities="com.example.smartremote.androidx-startup"
+177-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:31:13-68
+178            android:exported="false" >
+178-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:32:13-37
+179            <meta-data
+179-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:34:13-36:52
+180                android:name="androidx.work.WorkManagerInitializer"
+180-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:35:17-68
+181                android:value="androidx.startup" />
+181-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:36:17-49
+182            <meta-data
+182-->[androidx.emoji2:emoji2:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\cae70951d7ca277b35f370b1ec977128\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+183                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+183-->[androidx.emoji2:emoji2:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\cae70951d7ca277b35f370b1ec977128\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+184                android:value="androidx.startup" />
+184-->[androidx.emoji2:emoji2:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\cae70951d7ca277b35f370b1ec977128\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+185            <meta-data
+185-->[androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\arifj\.gradle\caches\8.13\transforms\f86b38a956c3142edbda984d0edd9f01\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:29:13-31:52
+186                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+186-->[androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\arifj\.gradle\caches\8.13\transforms\f86b38a956c3142edbda984d0edd9f01\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:30:17-78
+187                android:value="androidx.startup" />
+187-->[androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\arifj\.gradle\caches\8.13\transforms\f86b38a956c3142edbda984d0edd9f01\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:31:17-49
+188            <meta-data
+188-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+189                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+189-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+190                android:value="androidx.startup" />
+190-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+191        </provider>
+192
+193        <service
+193-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:39:9-45:35
+194            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+194-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:40:13-84
+195            android:directBootAware="false"
+195-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:41:13-44
+196            android:enabled="@bool/enable_system_job_service_default"
+196-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:42:13-70
+197            android:exported="true"
+197-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:43:13-36
+198            android:permission="android.permission.BIND_JOB_SERVICE" />
+198-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:44:13-69
+199        <service
+199-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:46:9-52:35
+200            android:name="androidx.work.impl.foreground.SystemForegroundService"
+200-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:47:13-81
+201            android:directBootAware="false"
+201-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:48:13-44
+202            android:enabled="@bool/enable_system_foreground_service_default"
+202-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:49:13-77
+203            android:exported="false" />
+203-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:50:13-37
+204
+205        <receiver
+205-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:54:9-59:35
+206            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+206-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:55:13-88
+207            android:directBootAware="false"
+207-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:56:13-44
+208            android:enabled="true"
+208-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:57:13-35
+209            android:exported="false" />
+209-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:58:13-37
+210        <receiver
+210-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:60:9-69:20
+211            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+211-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:61:13-88
+212            android:directBootAware="false"
+212-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:62:13-44
+213            android:enabled="false"
+213-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:63:13-36
+214            android:exported="false" >
+214-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:64:13-37
+215            <intent-filter>
+215-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:66:13-68:29
+216                <action android:name="android.intent.action.BOOT_COMPLETED" />
+216-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:67:17-79
+216-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:67:25-76
+217            </intent-filter>
+218        </receiver>
+219        <receiver
+219-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:70:9-80:20
+220            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+220-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:71:13-78
+221            android:directBootAware="false"
+221-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:72:13-44
+222            android:enabled="true"
+222-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:73:13-35
+223            android:exported="true"
+223-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:74:13-36
+224            android:permission="android.permission.DUMP" >
+224-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:75:13-57
+225            <intent-filter>
+225-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:77:13-79:29
+226                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+226-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:78:17-88
+226-->[androidx.work:work-runtime:2.12.0] C:\Users\arifj\.gradle\caches\8.13\transforms\af223b498f0f54f6d056972040d70384\transformed\work-runtime-2.12.0\AndroidManifest.xml:78:25-85
+227            </intent-filter>
+228        </receiver>
+229        <!--
+230        This activity is an invisible delegate activity to start scanner activity
+231        and receive result, so it's unnecessary to support screen orientation and
+232        we can avoid any side effect from activity recreation in any case.
+233        -->
+234        <activity
+234-->[com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\arifj\.gradle\caches\8.13\transforms\7e97952e7712f624c7ca6c25b80c2d32\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:15:9-20:20
+235            android:name="com.google.mlkit.vision.codescanner.internal.GmsBarcodeScanningDelegateActivity"
+235-->[com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\arifj\.gradle\caches\8.13\transforms\7e97952e7712f624c7ca6c25b80c2d32\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:16:13-107
+236            android:exported="false"
+236-->[com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\arifj\.gradle\caches\8.13\transforms\7e97952e7712f624c7ca6c25b80c2d32\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:17:13-37
+237            android:screenOrientation="portrait" >
+237-->[com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\arifj\.gradle\caches\8.13\transforms\7e97952e7712f624c7ca6c25b80c2d32\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:18:13-49
+238        </activity>
+239
+240        <service
+240-->[com.google.mlkit:vision-common:17.0.0] C:\Users\arifj\.gradle\caches\8.13\transforms\32c68c0617187cbdc281918a0a724640\transformed\vision-common-17.0.0\AndroidManifest.xml:9:9-15:19
+241            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+241-->[com.google.mlkit:vision-common:17.0.0] C:\Users\arifj\.gradle\caches\8.13\transforms\32c68c0617187cbdc281918a0a724640\transformed\vision-common-17.0.0\AndroidManifest.xml:10:13-91
+242            android:directBootAware="true"
+242-->[com.google.mlkit:common:18.9.0] C:\Users\arifj\.gradle\caches\8.13\transforms\e3ce48e1ae83969aa113a143aae67365\transformed\common-18.9.0\AndroidManifest.xml:17:13-43
+243            android:exported="false" >
+243-->[com.google.mlkit:vision-common:17.0.0] C:\Users\arifj\.gradle\caches\8.13\transforms\32c68c0617187cbdc281918a0a724640\transformed\vision-common-17.0.0\AndroidManifest.xml:11:13-37
+244            <meta-data
+244-->[com.google.mlkit:vision-common:17.0.0] C:\Users\arifj\.gradle\caches\8.13\transforms\32c68c0617187cbdc281918a0a724640\transformed\vision-common-17.0.0\AndroidManifest.xml:12:13-14:85
+245                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+245-->[com.google.mlkit:vision-common:17.0.0] C:\Users\arifj\.gradle\caches\8.13\transforms\32c68c0617187cbdc281918a0a724640\transformed\vision-common-17.0.0\AndroidManifest.xml:13:17-124
+246                android:value="com.google.firebase.components.ComponentRegistrar" />
+246-->[com.google.mlkit:vision-common:17.0.0] C:\Users\arifj\.gradle\caches\8.13\transforms\32c68c0617187cbdc281918a0a724640\transformed\vision-common-17.0.0\AndroidManifest.xml:14:17-82
+247            <meta-data
+247-->[com.google.mlkit:common:18.9.0] C:\Users\arifj\.gradle\caches\8.13\transforms\e3ce48e1ae83969aa113a143aae67365\transformed\common-18.9.0\AndroidManifest.xml:20:13-22:85
+248                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+248-->[com.google.mlkit:common:18.9.0] C:\Users\arifj\.gradle\caches\8.13\transforms\e3ce48e1ae83969aa113a143aae67365\transformed\common-18.9.0\AndroidManifest.xml:21:17-120
+249                android:value="com.google.firebase.components.ComponentRegistrar" />
+249-->[com.google.mlkit:common:18.9.0] C:\Users\arifj\.gradle\caches\8.13\transforms\e3ce48e1ae83969aa113a143aae67365\transformed\common-18.9.0\AndroidManifest.xml:22:17-82
+250        </service>
+251
+252        <provider
+252-->[com.google.mlkit:common:18.9.0] C:\Users\arifj\.gradle\caches\8.13\transforms\e3ce48e1ae83969aa113a143aae67365\transformed\common-18.9.0\AndroidManifest.xml:9:9-13:38
+253            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+253-->[com.google.mlkit:common:18.9.0] C:\Users\arifj\.gradle\caches\8.13\transforms\e3ce48e1ae83969aa113a143aae67365\transformed\common-18.9.0\AndroidManifest.xml:10:13-78
+254            android:authorities="com.example.smartremote.mlkitinitprovider"
+254-->[com.google.mlkit:common:18.9.0] C:\Users\arifj\.gradle\caches\8.13\transforms\e3ce48e1ae83969aa113a143aae67365\transformed\common-18.9.0\AndroidManifest.xml:11:13-69
+255            android:exported="false"
+255-->[com.google.mlkit:common:18.9.0] C:\Users\arifj\.gradle\caches\8.13\transforms\e3ce48e1ae83969aa113a143aae67365\transformed\common-18.9.0\AndroidManifest.xml:12:13-37
+256            android:initOrder="99" />
+256-->[com.google.mlkit:common:18.9.0] C:\Users\arifj\.gradle\caches\8.13\transforms\e3ce48e1ae83969aa113a143aae67365\transformed\common-18.9.0\AndroidManifest.xml:13:13-35
+257
+258        <activity
+258-->[com.google.android.gms:play-services-base:18.7.2] C:\Users\arifj\.gradle\caches\8.13\transforms\ace0275d446402165e1642286f7db4b9\transformed\play-services-base-18.7.2\AndroidManifest.xml:20:9-22:45
+259            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+259-->[com.google.android.gms:play-services-base:18.7.2] C:\Users\arifj\.gradle\caches\8.13\transforms\ace0275d446402165e1642286f7db4b9\transformed\play-services-base-18.7.2\AndroidManifest.xml:20:19-85
+260            android:exported="false"
+260-->[com.google.android.gms:play-services-base:18.7.2] C:\Users\arifj\.gradle\caches\8.13\transforms\ace0275d446402165e1642286f7db4b9\transformed\play-services-base-18.7.2\AndroidManifest.xml:22:19-43
+261            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+261-->[com.google.android.gms:play-services-base:18.7.2] C:\Users\arifj\.gradle\caches\8.13\transforms\ace0275d446402165e1642286f7db4b9\transformed\play-services-base-18.7.2\AndroidManifest.xml:21:19-78
+262
+263        <meta-data
+263-->[com.google.android.gms:play-services-basement:18.9.0] C:\Users\arifj\.gradle\caches\8.13\transforms\2e4f23570630e112a2833d64d220e340\transformed\play-services-basement-18.9.0\AndroidManifest.xml:21:9-23:69
+264            android:name="com.google.android.gms.version"
+264-->[com.google.android.gms:play-services-basement:18.9.0] C:\Users\arifj\.gradle\caches\8.13\transforms\2e4f23570630e112a2833d64d220e340\transformed\play-services-basement-18.9.0\AndroidManifest.xml:22:13-58
+265            android:value="@integer/google_play_services_version" />
+265-->[com.google.android.gms:play-services-basement:18.9.0] C:\Users\arifj\.gradle\caches\8.13\transforms\2e4f23570630e112a2833d64d220e340\transformed\play-services-basement-18.9.0\AndroidManifest.xml:23:13-66
+266
+267        <uses-library
+267-->[androidx.window:window:1.5.0] C:\Users\arifj\.gradle\caches\8.13\transforms\39e3a5004459aa134626c7cd980567e3\transformed\window-1.5.0\AndroidManifest.xml:23:9-25:40
+268            android:name="androidx.window.extensions"
+268-->[androidx.window:window:1.5.0] C:\Users\arifj\.gradle\caches\8.13\transforms\39e3a5004459aa134626c7cd980567e3\transformed\window-1.5.0\AndroidManifest.xml:24:13-54
+269            android:required="false" />
+269-->[androidx.window:window:1.5.0] C:\Users\arifj\.gradle\caches\8.13\transforms\39e3a5004459aa134626c7cd980567e3\transformed\window-1.5.0\AndroidManifest.xml:25:13-37
+270        <uses-library
+270-->[androidx.window:window:1.5.0] C:\Users\arifj\.gradle\caches\8.13\transforms\39e3a5004459aa134626c7cd980567e3\transformed\window-1.5.0\AndroidManifest.xml:26:9-28:40
+271            android:name="androidx.window.sidecar"
+271-->[androidx.window:window:1.5.0] C:\Users\arifj\.gradle\caches\8.13\transforms\39e3a5004459aa134626c7cd980567e3\transformed\window-1.5.0\AndroidManifest.xml:27:13-51
+272            android:required="false" />
+272-->[androidx.window:window:1.5.0] C:\Users\arifj\.gradle\caches\8.13\transforms\39e3a5004459aa134626c7cd980567e3\transformed\window-1.5.0\AndroidManifest.xml:28:13-37
+273
+274        <service
+274-->[androidx.room:room-runtime-android:2.8.5] C:\Users\arifj\.gradle\caches\8.13\transforms\a91c51b7a52efe4c295a3b8dddabab9b\transformed\room-runtime\AndroidManifest.xml:24:9-28:63
+275            android:name="androidx.room.MultiInstanceInvalidationService"
+275-->[androidx.room:room-runtime-android:2.8.5] C:\Users\arifj\.gradle\caches\8.13\transforms\a91c51b7a52efe4c295a3b8dddabab9b\transformed\room-runtime\AndroidManifest.xml:25:13-74
+276            android:directBootAware="true"
+276-->[androidx.room:room-runtime-android:2.8.5] C:\Users\arifj\.gradle\caches\8.13\transforms\a91c51b7a52efe4c295a3b8dddabab9b\transformed\room-runtime\AndroidManifest.xml:26:13-43
+277            android:exported="false" />
+277-->[androidx.room:room-runtime-android:2.8.5] C:\Users\arifj\.gradle\caches\8.13\transforms\a91c51b7a52efe4c295a3b8dddabab9b\transformed\room-runtime\AndroidManifest.xml:27:13-37
+278
+279        <receiver
+279-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+280            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+280-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+281            android:directBootAware="false"
+281-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+282            android:enabled="true"
+282-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+283            android:exported="true"
+283-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+284            android:permission="android.permission.DUMP" >
+284-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+285            <intent-filter>
+285-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+286                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+286-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+286-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+287            </intent-filter>
+288            <intent-filter>
+288-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+289                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+289-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+289-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+290            </intent-filter>
+291            <intent-filter>
+291-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+292                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+292-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+292-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+293            </intent-filter>
+294            <intent-filter>
+294-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+295                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+295-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+295-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\arifj\.gradle\caches\8.13\transforms\38c1e4ed0c41c7514dbcc8202f04cbb3\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+296            </intent-filter>
+297        </receiver>
+298
+299        <service
+299-->[com.google.android.datatransport:transport-backend-cct:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\a65191ca18e1565ebe7de4ffa68607c1\transformed\transport-backend-cct-3.1.3\AndroidManifest.xml:29:9-35:19
+300            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+300-->[com.google.android.datatransport:transport-backend-cct:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\a65191ca18e1565ebe7de4ffa68607c1\transformed\transport-backend-cct-3.1.3\AndroidManifest.xml:30:13-103
+301            android:exported="false" >
+301-->[com.google.android.datatransport:transport-backend-cct:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\a65191ca18e1565ebe7de4ffa68607c1\transformed\transport-backend-cct-3.1.3\AndroidManifest.xml:31:13-37
+302            <meta-data
+302-->[com.google.android.datatransport:transport-backend-cct:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\a65191ca18e1565ebe7de4ffa68607c1\transformed\transport-backend-cct-3.1.3\AndroidManifest.xml:32:13-34:39
+303                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+303-->[com.google.android.datatransport:transport-backend-cct:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\a65191ca18e1565ebe7de4ffa68607c1\transformed\transport-backend-cct-3.1.3\AndroidManifest.xml:33:17-94
+304                android:value="cct" />
+304-->[com.google.android.datatransport:transport-backend-cct:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\a65191ca18e1565ebe7de4ffa68607c1\transformed\transport-backend-cct-3.1.3\AndroidManifest.xml:34:17-36
+305        </service>
+306        <service
+306-->[com.google.android.datatransport:transport-runtime:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\698b4d894aabae94b4d936b25e3bb6b3\transformed\transport-runtime-3.1.3\AndroidManifest.xml:26:9-30:19
+307            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+307-->[com.google.android.datatransport:transport-runtime:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\698b4d894aabae94b4d936b25e3bb6b3\transformed\transport-runtime-3.1.3\AndroidManifest.xml:27:13-117
+308            android:exported="false"
+308-->[com.google.android.datatransport:transport-runtime:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\698b4d894aabae94b4d936b25e3bb6b3\transformed\transport-runtime-3.1.3\AndroidManifest.xml:28:13-37
+309            android:permission="android.permission.BIND_JOB_SERVICE" >
+309-->[com.google.android.datatransport:transport-runtime:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\698b4d894aabae94b4d936b25e3bb6b3\transformed\transport-runtime-3.1.3\AndroidManifest.xml:29:13-69
+310        </service>
+311
+312        <receiver
+312-->[com.google.android.datatransport:transport-runtime:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\698b4d894aabae94b4d936b25e3bb6b3\transformed\transport-runtime-3.1.3\AndroidManifest.xml:32:9-34:40
+313            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+313-->[com.google.android.datatransport:transport-runtime:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\698b4d894aabae94b4d936b25e3bb6b3\transformed\transport-runtime-3.1.3\AndroidManifest.xml:33:13-132
+314            android:exported="false" />
+314-->[com.google.android.datatransport:transport-runtime:3.1.3] C:\Users\arifj\.gradle\caches\8.13\transforms\698b4d894aabae94b4d936b25e3bb6b3\transformed\transport-runtime-3.1.3\AndroidManifest.xml:34:13-37
+315    </application>
+316
+317</manifest>

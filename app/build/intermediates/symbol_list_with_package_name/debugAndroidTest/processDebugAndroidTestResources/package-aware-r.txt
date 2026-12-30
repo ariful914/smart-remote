@@ -1,3 +1,0 @@
-com.example.smartremote.test
-style WhiteBackgroundDialogTheme
-style WhiteBackgroundTheme

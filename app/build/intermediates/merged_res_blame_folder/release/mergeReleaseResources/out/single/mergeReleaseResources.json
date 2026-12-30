@@ -1,314 +1,98 @@
 [
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-hdpi-v4_ic_call_decline.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-hdpi-v4/ic_call_decline.png"
+        "merged": "com.example.smartremote.app-release-68:/drawable_ic_settings.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/ic_settings.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xhdpi-v4_notify_panel_notification_icon_bg.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png"
+        "merged": "com.example.smartremote.app-release-68:/drawable_ic_check.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/ic_check.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-hdpi-v4_ic_call_answer_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-hdpi-v4/ic_call_answer_low.png"
+        "merged": "com.example.smartremote.app-release-68:/layout-television_activity_main.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/layout-television/activity_main.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-ldpi-v4_ic_call_answer_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-ldpi-v4/ic_call_answer_low.png"
+        "merged": "com.example.smartremote.app-release-68:/drawable_ic_filters.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/ic_filters.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xxhdpi-v4_ic_call_answer_video.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xxhdpi-v4/ic_call_answer_video.png"
+        "merged": "com.example.smartremote.app-release-68:/mipmap-anydpi-v33_ic_launcher.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/mipmap-anydpi-v33/ic_launcher.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-anydpi-v21_ic_call_decline_low.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-anydpi-v21/ic_call_decline_low.xml"
+        "merged": "com.example.smartremote.app-release-68:/drawable_ic_remote.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/ic_remote.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable_notification_bg_low.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable/notification_bg_low.xml"
+        "merged": "com.example.smartremote.app-release-68:/color_nav_tint.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/color/nav_tint.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/layout-v21_notification_template_icon_group.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/layout-v21/notification_template_icon_group.xml"
+        "merged": "com.example.smartremote.app-release-68:/drawable_ic_block.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/ic_block.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-anydpi-v21_ic_call_answer_low.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-anydpi-v21/ic_call_answer_low.xml"
+        "merged": "com.example.smartremote.app-release-68:/drawable_ic_chart.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/ic_chart.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-hdpi-v4_notify_panel_notification_icon_bg.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-hdpi-v4/notify_panel_notification_icon_bg.png"
+        "merged": "com.example.smartremote.app-release-68:/drawable_shield.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/shield.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-mdpi-v4_ic_call_decline_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-mdpi-v4/ic_call_decline_low.png"
+        "merged": "com.example.smartremote.app-release-68:/drawable_ic_logo.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/ic_logo.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-mdpi-v4_ic_call_answer_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-mdpi-v4/ic_call_answer_low.png"
+        "merged": "com.example.smartremote.app-release-68:/layout_activity_main.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/layout/activity_main.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-anydpi-v21_ic_call_answer.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-anydpi-v21/ic_call_answer.xml"
+        "merged": "com.example.smartremote.app-release-68:/drawable_ic_home.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/ic_home.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-hdpi-v4_notification_bg_low_normal.9.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-hdpi-v4/notification_bg_low_normal.9.png"
+        "merged": "com.example.smartremote.app-release-68:/color_tv_menu_text.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/color/tv_menu_text.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-mdpi-v4_notification_bg_normal.9.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-mdpi-v4/notification_bg_normal.9.png"
+        "merged": "com.example.smartremote.app-release-68:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/xml/data_extraction_rules.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xxxhdpi-v4_ic_call_decline_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xxxhdpi-v4/ic_call_decline_low.png"
+        "merged": "com.example.smartremote.app-release-68:/xml_touchpad_accessibility_service.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/xml/touchpad_accessibility_service.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable_ic_remote_background.xml.flat",
-        "source": "com.example.smartremote.app-main-46:/drawable/ic_remote_background.xml"
+        "merged": "com.example.smartremote.app-release-68:/drawable_ic_remote_background.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/ic_remote_background.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xhdpi-v4_notification_bg_normal.9.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xhdpi-v4/notification_bg_normal.9.png"
+        "merged": "com.example.smartremote.app-release-68:/drawable_tv_focus.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/tv_focus.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-mdpi-v4_notification_bg_low_pressed.9.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-mdpi-v4/notification_bg_low_pressed.9.png"
+        "merged": "com.example.smartremote.app-release-68:/drawable_tv_menu_item.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/tv_menu_item.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/layout_ime_secondary_split_test_activity.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/layout/ime_secondary_split_test_activity.xml"
+        "merged": "com.example.smartremote.app-release-68:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/mipmap-anydpi-v26/ic_launcher.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/color_vector_tint_theme_color.xml.flat",
-        "source": "com.example.smartremote.app-ui-release-6:/color/vector_tint_theme_color.xml"
+        "merged": "com.example.smartremote.app-release-68:/drawable_tv_banner.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/tv_banner.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xhdpi-v4_notification_bg_low_normal.9.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xhdpi-v4/notification_bg_low_normal.9.png"
+        "merged": "com.example.smartremote.app-release-68:/layout_tv_menu_item.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/layout/tv_menu_item.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/drawable-mdpi-v4_notify_panel_notification_icon_bg.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-mdpi-v4/notify_panel_notification_icon_bg.png"
+        "merged": "com.example.smartremote.app-release-68:/xml_backup_rules.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/xml/backup_rules.xml"
     },
     {
-        "merged": "com.example.smartremote.app-release-45:/mipmap-anydpi-v33_ic_launcher.xml.flat",
-        "source": "com.example.smartremote.app-main-46:/mipmap-anydpi-v33/ic_launcher.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable_notification_icon_background.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable/notification_icon_background.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-hdpi-v4_ic_call_answer_video_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-hdpi-v4/ic_call_answer_video_low.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/layout_custom_dialog.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/layout/custom_dialog.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-hdpi-v4_ic_call_answer.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-hdpi-v4/ic_call_answer.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/layout_notification_template_part_chronometer.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/layout/notification_template_part_chronometer.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xhdpi-v4_ic_call_answer.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xhdpi-v4/ic_call_answer.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xhdpi-v4_ic_call_answer_video_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xhdpi-v4/ic_call_answer_video_low.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable_ic_remote.xml.flat",
-        "source": "com.example.smartremote.app-main-46:/drawable/ic_remote.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-mdpi-v4_notification_bg_normal_pressed.9.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-mdpi-v4/notification_bg_normal_pressed.9.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-hdpi-v4_notification_bg_low_pressed.9.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-hdpi-v4/notification_bg_low_pressed.9.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-hdpi-v4_ic_call_answer_video.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-hdpi-v4/ic_call_answer_video.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xhdpi-v4_notification_bg_normal_pressed.9.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/layout_notification_template_part_time.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/layout/notification_template_part_time.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xhdpi-v4_notification_bg_low_pressed.9.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xhdpi-v4/notification_bg_low_pressed.9.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xxhdpi-v4_ic_call_decline_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xxhdpi-v4/ic_call_decline_low.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "com.example.smartremote.app-main-46:/mipmap-anydpi-v26/ic_launcher.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-ldpi-v4_ic_call_decline.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-ldpi-v4/ic_call_decline.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-anydpi-v21_ic_call_decline.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-anydpi-v21/ic_call_decline.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-mdpi-v4_ic_call_answer_video_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-mdpi-v4/ic_call_answer_video_low.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xhdpi-v4_ic_call_decline.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xhdpi-v4/ic_call_decline.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xhdpi-v4_ic_call_answer_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xhdpi-v4/ic_call_answer_low.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xxxhdpi-v4_ic_call_answer.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xxxhdpi-v4/ic_call_answer.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-ldpi-v4_ic_call_answer_video_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-ldpi-v4/ic_call_answer_video_low.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/layout-v21_notification_action_tombstone.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/layout-v21/notification_action_tombstone.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xhdpi-v4_ic_call_answer_video.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xhdpi-v4/ic_call_answer_video.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xxhdpi-v4_ic_call_answer_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xxhdpi-v4/ic_call_answer_low.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xxxhdpi-v4_ic_call_answer_video.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xxxhdpi-v4/ic_call_answer_video.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xxhdpi-v4_ic_call_decline.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xxhdpi-v4/ic_call_decline.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-mdpi-v4_ic_call_decline.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-mdpi-v4/ic_call_decline.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xxhdpi-v4_ic_call_answer.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xxhdpi-v4/ic_call_answer.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-hdpi-v4_ic_call_decline_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-hdpi-v4/ic_call_decline_low.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-mdpi-v4_notification_bg_low_normal.9.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-mdpi-v4/notification_bg_low_normal.9.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-hdpi-v4_notification_bg_normal_pressed.9.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-hdpi-v4/notification_bg_normal_pressed.9.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/layout-v21_notification_action.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/layout-v21/notification_action.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/layout_ime_base_split_test_activity.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/layout/ime_base_split_test_activity.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-anydpi-v21_ic_call_answer_video.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-anydpi-v21/ic_call_answer_video.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/color_vector_tint_color.xml.flat",
-        "source": "com.example.smartremote.app-ui-release-6:/color/vector_tint_color.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-v21_notification_action_background.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-v21/notification_action_background.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-ldpi-v4_ic_call_answer.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-ldpi-v4/ic_call_answer.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-mdpi-v4_ic_call_answer_video.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-mdpi-v4/ic_call_answer_video.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-hdpi-v4_notification_oversize_large_icon_bg.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-hdpi-v4/notification_oversize_large_icon_bg.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable_notification_tile_bg.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable/notification_tile_bg.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xxxhdpi-v4_ic_call_decline.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xxxhdpi-v4/ic_call_decline.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xxhdpi-v4_ic_call_answer_video_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xxhdpi-v4/ic_call_answer_video_low.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-anydpi-v21_ic_call_answer_video_low.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-anydpi-v21/ic_call_answer_video_low.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xhdpi-v4_ic_call_decline_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xhdpi-v4/ic_call_decline_low.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/layout-v21_notification_template_custom_big.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/layout-v21/notification_template_custom_big.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable_notification_bg.xml.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable/notification_bg.xml"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-mdpi-v4_ic_call_answer.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-mdpi-v4/ic_call_answer.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-ldpi-v4_ic_call_answer_video.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-ldpi-v4/ic_call_answer_video.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-hdpi-v4_notification_bg_normal.9.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-hdpi-v4/notification_bg_normal.9.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xxxhdpi-v4_ic_call_answer_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xxxhdpi-v4/ic_call_answer_low.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-ldpi-v4_ic_call_decline_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-ldpi-v4/ic_call_decline_low.png"
-    },
-    {
-        "merged": "com.example.smartremote.app-release-45:/drawable-xxxhdpi-v4_ic_call_answer_video_low.png.flat",
-        "source": "com.example.smartremote.app-core-1.13.1-33:/drawable-xxxhdpi-v4/ic_call_answer_video_low.png"
+        "merged": "com.example.smartremote.app-release-68:/drawable_ic_activity.xml.flat",
+        "source": "com.example.smartremote.app-main-69:/drawable/ic_activity.xml"
     }
 ]

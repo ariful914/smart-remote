@@ -23,6 +23,9 @@ class AndroidTvRemoteTransport(context: Context, private val network: Network? =
     private val alias = "SmartRemoteTLSv2"
     @Volatile private var socket: SSLSocket? = null
     @Volatile private var closed = false
+    @Volatile private var activeFeatures = 0
+    @Volatile private var imeCounter = 0
+    @Volatile private var imeFieldCounter = 0
 
     fun submit(value: String) = code.complete(value)
 
@@ -170,12 +173,13 @@ class AndroidTvRemoteTransport(context: Context, private val network: Network? =
             pins.edit().putString(host, it).putBoolean(versionKey, true).apply()
         } else saved
         open(host, port, entry, key).use { link ->
-            var features = 99
+            var features = 615 // PING, KEY, IME, POWER, VOLUME and APP_LINK
             while (!closed) {
                 val msg = link.inputStream.frame().fields()
                 when {
                     1 in msg -> {
                         features = features and ((msg[1] as ByteArray).fields()[1] as? Int ?: 0)
+                        activeFeatures = features
                         check(features and 2 != 0) { "TV does not support keys" }
                         val info = number(3, 1) + field(4, "1") + field(5, "SmartRemote") + field(6, "1.0")
                         write(field(1, number(1, features) + field(2, info)))
@@ -191,12 +195,45 @@ class AndroidTvRemoteTransport(context: Context, private val network: Network? =
                         val nonce = (msg[8] as ByteArray).fields()[1] as? Int ?: 0
                         write(field(9, number(1, nonce)))
                     }
+                    20 in msg -> {
+                        val inject = (msg[20] as ByteArray).fields()
+                        val appInfo = (inject[1] as? ByteArray)?.fields().orEmpty()
+                        val textStatus = (inject[2] as? ByteArray)?.fields().orEmpty()
+                        imeCounter = appInfo[1] as? Int ?: imeCounter
+                        imeFieldCounter = textStatus[1] as? Int ?: imeFieldCounter
+                    }
+                    21 in msg -> {
+                        val edit = (msg[21] as ByteArray).fields()
+                        if (imeCounter == 0) imeCounter = edit[1] as? Int ?: 0
+                        if (imeFieldCounter == 0) imeFieldCounter = edit[2] as? Int ?: 0
+                    }
+                    22 in msg -> {
+                        val request = (msg[22] as ByteArray).fields()
+                        val textStatus = (request[2] as? ByteArray)?.fields().orEmpty()
+                        imeFieldCounter = textStatus[1] as? Int ?: imeFieldCounter
+                    }
                 }
             }
         }
     }
 
     fun send(command: RemoteCommand) = writeFrame(keyFrames.getValue(command))
+
+    @Synchronized fun sendText(text: String) {
+        require(text.isNotEmpty()) { "Enter text to send" }
+        check(activeFeatures and 4 != 0) { "This TV does not support remote keyboard input" }
+        check(imeCounter != 0 && imeFieldCounter != 0) { "Select a text field on the TV first" }
+        val length = text.length
+        val textStatus = number(1, length) + field(2, text) + number(3, length) + number(4, length)
+        val editInfo = field(1, textStatus) + number(2, 1)
+        writeFrame(frame(field(21, number(1, imeCounter) + number(2, imeFieldCounter) + field(3, editInfo))))
+    }
+
+    fun launchApp(appLink: String) {
+        check(activeFeatures and 512 != 0) { "This TV does not support app links" }
+        require(appLink == "smartremote://apps" || appLink.startsWith("https://") || appLink.startsWith("market://"))
+        writeFrame(frame(field(90, field(1, appLink))))
+    }
 
     override fun close() {
         closed = true

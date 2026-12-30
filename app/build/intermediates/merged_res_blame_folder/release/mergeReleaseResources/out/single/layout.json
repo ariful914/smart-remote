@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.smartremote.app-mergeReleaseResources-67:/layout/activity_main.xml",
+        "source": "com.example.smartremote.app-main-69:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.smartremote.app-mergeReleaseResources-67:/layout/tv_menu_item.xml",
+        "source": "com.example.smartremote.app-main-69:/layout/tv_menu_item.xml"
+    }
+]

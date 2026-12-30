@@ -1,0 +1,20 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingHorizontal="20dp" android:paddingVertical="16dp" android:paddingLeft="20dp" android:paddingRight="20dp"
+        android:paddingTop="16dp" android:paddingBottom="16dp" android:gravity="center_vertical"
+        android:drawablePadding="10dp" android:fontFamily="sans-serif-medium"
+        android:textSize="24sp" android:textColor="@color/shield_title"/>
+    <com.google.android.material.tabs.TabLayout android:id="@+id/tabs"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        app:tabMode="fixed" app:tabIndicatorFullWidth="false" app:tabIndicatorColor="@color/shield_accent"
+        app:tabTextColor="@color/shield_tab_text" app:tabSelectedTextColor="@color/shield_accent" android:background="@color/shield_surface"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:padding="16dp"
+        android:clipToPadding="false" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1"/>
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/nav" android:layout_width="match_parent" android:layout_height="wrap_content"
+        app:labelVisibilityMode="labeled" android:background="@color/shield_navigation" app:elevation="0dp"
+        app:itemIconTint="@color/nav_tint" app:itemTextColor="@color/nav_tint"/>
+</LinearLayout>
